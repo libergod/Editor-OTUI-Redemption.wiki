@@ -23,6 +23,6 @@ This folder contains everything you need to use, extend, and contribute to the p
 - **Contributor / AI agent?** Read [Architecture](./ARCHITECTURE.md) and [Contributing](./CONTRIBUTING.md), then check the root [AGENTS.md](../AGENTS.md) for agent-specific rules.
 - **Working on OTUI parsing/export?** Read [OTUI Format Reference](./OTUI_FORMAT.md) and [../OTCR-COMPLIANCE.md](../OTCR-COMPLIANCE.md).
 
-## Project Goal
+## 🧭 Project Goal
 
 This editor exists to let developers build and edit **OTUI interfaces and OTClient modules visually**, without needing to launch `otclient.exe` / `otclient_dx_x64.exe` / `otclient_gl_x64.exe` for every iteration. The long-term goal is full **module management** (multiple `.otui` + `.lua` files working together, previewed as a cohesive OTClient module) directly inside this editor. See [Roadmap](./ROADMAP.md) for details.
